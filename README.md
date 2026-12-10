@@ -25,23 +25,9 @@
 
 ## 🤖 About Me
 
-Hi, I'm **Yahia**.
+Hi! I'm Yahya Elkhoulati, a final-year engineering student specializing in Robotics and Connected Objects at ENIAD – National School of Artificial Intelligence and Digital, Morocco.
 
-🎓 5th Year Engineering Student in **Robotics and Connected Objects (ROC)** at ENIAD Berkane.
-
-🤖 Passionate about Robotics, Artificial Intelligence and Autonomous Systems.
-
-💻 ROS 2 Developer focused on intelligent robotic applications.
-
-🌐 IoT & Embedded Systems Enthusiast.
-
-🔭 Interested in Autonomous Systems, Self-Driving Vehicles and Intelligent Robotics.
-
-🚗 Passionate about Autonomous Driving, Mobile Robotics and AI-powered Navigation.
-
-🧠 Exploring the integration of Computer Vision, SLAM and Reinforcement Learning for next-generation robotic systems.
-
-📍 Driouch, Nador, Morocco 🇲🇦
+I'm passionate about engineering intelligent autonomous systems, combining robotics, embedded software, and artificial intelligence to bridge the gap between the digital and physical worlds.
 
 ---
 
