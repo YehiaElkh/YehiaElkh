@@ -95,14 +95,19 @@ I'm passionate about engineering intelligent autonomous systems, combining robot
 
 ---
 
-## ☁️ Cloud & Backend
+---
+
+## 🥽 Extended Reality (XR) & Simulation
 
 <p align="left">
 
-<img src="https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi" />
-<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql" />
-<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite" />
+<img src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white" />
+<img src="https://img.shields.io/badge/Unity%20XR-000000?style=for-the-badge&logo=unity&logoColor=white" />
+<img src="https://img.shields.io/badge/OpenXR-4A90E2?style=for-the-badge" />
+<img src="https://img.shields.io/badge/VR-Virtual%20Reality-blueviolet?style=for-the-badge" />
+<img src="https://img.shields.io/badge/AR-Augmented%20Reality-blue?style=for-the-badge" />
+<img src="https://img.shields.io/badge/XR-Extended%20Reality-success?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Digital%20Twin-Industrial%20Simulation-orange?style=for-the-badge" />
 
 </p>
 
