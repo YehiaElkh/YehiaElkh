@@ -42,6 +42,9 @@ I'm passionate about engineering intelligent autonomous systems, combining robot
 <img src="https://img.shields.io/badge/Gazebo-Simulation-orange?style=for-the-badge" />
 <img src="https://img.shields.io/badge/RViz-Visualization-blue?style=for-the-badge" />
 <img src="https://img.shields.io/badge/SLAM-Localization-success?style=for-the-badge" />
+<img src="https://img.shields.io/badge/TF2-ROS2-blue?style=for-the-badge&logo=ros" />
+<img src="https://img.shields.io/badge/URDF-Robot%20Modeling-orange?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Motion%20Planning-Robotics-success?style=for-the-badge" />
 
 </p>
 
@@ -56,6 +59,7 @@ I'm passionate about engineering intelligent autonomous systems, combining robot
 <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
 <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
 <img src="https://img.shields.io/badge/Bash-Scripting-121011?style=for-the-badge&logo=gnu-bash" />
+<img src="https://img.shields.io/badge/Modern%20C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
 
 </p>
 
@@ -84,6 +88,8 @@ I'm passionate about engineering intelligent autonomous systems, combining robot
 <img src="https://img.shields.io/badge/Raspberry%20Pi-C51A4A?style=for-the-badge&logo=raspberrypi" />
 <img src="https://img.shields.io/badge/MQTT-660066?style=for-the-badge" />
 <img src="https://img.shields.io/badge/PlatformIO-F5822A?style=for-the-badge&logo=platformio" />
+<img src="https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics" />
+<img src="https://img.shields.io/badge/FreeRTOS-Real--Time-blue?style=for-the-badge" />
 
 </p>
 
